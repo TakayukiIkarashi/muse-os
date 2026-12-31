@@ -1,0 +1,139 @@
+/* 色は暖かいクリーム、暗いときは暖かいココア。桃色は注意、赤は危険だけに使う */
+:root {
+  --surface: #fff8ef;
+  --surface-2: #f8ecdd;
+  --surface-3: #efdfcb;
+  --text: #33251c;
+  --muted: #6f5b4d;
+  --border: #dcc7b0;
+  --accent: #006bff;
+  --on-accent: #ffffff;
+  /* 文字と枠に使うアクセント色。下地との対比は App が持ち主の色から作る */
+  --accent-ink: #005ccc;
+  --accent-ink-dark: #66a6ff;
+  --peach: #964a14;
+  --peach-soft: #ffe3cc;
+  --danger: #b3261e;
+  --on-danger: #ffffff;
+  --shadow: 0 10px 30px rgb(80 50 30 / 0.18);
+  --font-ui: "Geist Variable", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, sans-serif;
+  --font-mono: "Geist Mono Variable", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 14px;
+  color-scheme: light;
+  /* 一覧の上の帯と、状態の行の高さ */
+  --bar-h: calc(2.15rem + 0.6rem + 1px);
+  --status-h: calc(2.15rem + 1px);
+}
+@media (pointer: coarse) {
+  :root {
+    --bar-h: calc(2.75rem + 0.6rem + 1px);
+    --status-h: calc(2.75rem + 1px);
+  }
+}
+:root[data-theme="dark"] {
+  --surface: #2a201b;
+  --surface-2: #342822;
+  --surface-3: #43342b;
+  --text: #f7ebdd;
+  --muted: #c9b5a3;
+  --border: #564438;
+  --peach: #ffb27d;
+  --peach-soft: #59382a;
+  --danger: #ff9b90;
+  --on-danger: #2a0b08;
+  --shadow: 0 12px 34px rgb(0 0 0 / 0.45);
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.hatch-space-root {
+  height: 100vh;
+  height: 100dvh;
+  overflow: hidden;
+  font-family: var(--font-ui);
+  font-size: 1rem;
+  font-weight: 450;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--surface);
+  -webkit-text-size-adjust: 100%;
+}
+button,
+input {
+  font: inherit;
+  color: inherit;
+}
+h1,
+h2,
+p,
+dl,
+dd,
+ul {
+  margin: 0;
+  padding: 0;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 2px solid var(--accent-ink);
+  outline-offset: 2px;
+}
+.num {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.ellipsis {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.break-name {
+  overflow-wrap: anywhere;
+}
+.selectable {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+/* スクロールバー */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: var(--border);
+  background-clip: padding-box;
+}
+
+:root[data-motion="off"] *,
+:root[data-motion="off"] *::before,
+:root[data-motion="off"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

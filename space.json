@@ -1,0 +1,8 @@
+{
+  "description": "A desktop-style Muse OS space with windows, files, a code editor, a terminal, a browser, chat and a 3D room wallpaper.",
+  "entry": "client/dist/index.html",
+  "name": "Muse OS",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "muse-os"
+}
