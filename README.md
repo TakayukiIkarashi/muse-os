@@ -2,6 +2,57 @@
 
 **使うには、Muse の Space（TypeScript）が必要です。** くわしくは「[動く環境](#動く環境)」を見てください。
 
+<p align="center"><b>Muse の中に、自分のデスクトップを。</b></p>
+
+<p align="center">
+<a href="docs/img/hero-os.webp"><img src="docs/img/hero-os.webp" alt="Muse OS の画面。3Dの部屋の壁紙の上にエディターとターミナルの窓が重なっている" width="100%"></a>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/os-chat.webp"><img src="docs/img/os-chat.webp" alt="Muse OS のチャットの窓。開いた直後で、頼みごとの例が3つ並んでいる" width="100%"></a><br>
+<b>Museチャット</b><br>会話は保存され、次に開いたときも続きから話せます。ファイルの作成・読み取り・整理も頼めます。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/os-files.webp"><img src="docs/img/os-files.webp" alt="ファイルの窓。フォルダと見本のファイルが一覧で並んでいる" width="100%"></a><br>
+<b>ファイル</b><br>アップロード、ダウンロード、ZIP での書き出しができます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/os-editor.webp"><img src="docs/img/os-editor.webp" alt="エディターの窓。Python の見本のプログラムが色分けして表示されている" width="100%"></a><br>
+<b>エディター</b><br>色分けつきで編集できます。Vim のキー操作も使えます。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/os-terminal.webp"><img src="docs/img/os-terminal.webp" alt="ターミナルの窓。ls と tree でファイルの一覧を表示している" width="100%"></a><br>
+<b>ターミナル</b><br>ls・cat・grep・tree などで、保存したファイルを操作できます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/os-browser.webp"><img src="docs/img/os-browser.webp" alt="ブラウザの窓。保存した HTML の見本ページを表示している" width="100%"></a><br>
+<b>ブラウザ</b><br>検索とページの読み取り表示ができます。保存した HTML も開けます。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/os-preview.webp"><img src="docs/img/os-preview.webp" alt="プレビューの窓。Markdown の買い物メモを表示している" width="100%"></a><br>
+<b>プレビュー</b><br>画像、PDF、Markdown、動画、音声、ZIP を開けます。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="docs/img/os-settings.webp"><img src="docs/img/os-settings.webp" alt="設定の窓の外観。テーマ、アクセント色、壁紙、ドックの位置を選べる" width="100%"></a><br>
+<b>設定</b><br>ライトとダーク、アクセント色、壁紙6種類、ドックの位置を変えられます。
+</td>
+<td width="50%" valign="top">
+<a href="docs/img/os-dark.webp"><img src="docs/img/os-dark.webp" alt="ダークにした Muse OS。ファイルとエディターの窓が暗い色になっている" width="100%"></a><br>
+<b>ダーク</b><br>窓もドックも暗い色に変わります。
+</td>
+</tr>
+</table>
+
+<sub>画像は、Muse の代わりの部品を使って手元で動かした画面です。Jolly の権利は Meta にあり、MIT の対象外です。画像を押すと大きく見られます。`docs/img/` は説明用で、Space の組み立てには要りません。</sub>
+
 ## これは何か
 
 Muse の中で動く、デスクトップ風の画面です。窓、ファイル、エディター、ターミナル、ブラウザ、チャット、3D の部屋の壁紙があります。画面は持ち主だけが使えます。
